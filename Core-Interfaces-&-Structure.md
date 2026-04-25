@@ -8,7 +8,7 @@ All services are accessible via the main gateway: the `TachyonAPI` interface.
 
 ## 🚪 The Main Gateway
 
-### `TachyonAPI<V>`
+`TachyonAPI<V>`
 The central hub for the Tachyon ecosystem. You retrieve an instance of this interface using the Bukkit Services Manager.
 * `getComponentRegistry()`: Retrieves the component registry.
 * `getTachyonProfileRegistry()`: Retrieves the live player profiles.
