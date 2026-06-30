@@ -1,5 +1,4 @@
-### 🌌 Tachyon Wiki (EN)
-
+### 🌌 Tachyon Wiki
 - [Home](Home)
 - [Architecture](Architecture)
 - [Getting Started](Getting-Started)
